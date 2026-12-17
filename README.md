@@ -10,6 +10,16 @@ Bot: The blood bank application was built with Django and SQLite.
      (Sources: page 2)
 ```
 
+## Demo
+
+Asking questions about a CV (answers come only from the document, with source pages):
+
+![Demo: questions about skills, projects and studies](screenshots/demo-1.png)
+
+Questions outside the document are declined, and questions in other languages are answered in that language:
+
+![Demo: off-topic question and a question in German](screenshots/demo-2.png)
+
 ## How it works
 
 This project uses **Retrieval-Augmented Generation (RAG)**:
